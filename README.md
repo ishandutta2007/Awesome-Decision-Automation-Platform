@@ -65,6 +65,7 @@ Below is a curated list of enterprise SaaS decision platforms, sorted by **Compa
 | **[Decisions](https://decisions.com/)** | **~$50 Million Revenue** (Growth Equity backed) | Low-code business process and decision automation platform featuring visual rule designers, workflow engines, and enterprise integrations. | Enterprise licensing custom quoted; entry tier starts at ~$1,000/month | 7-day free trial (full enterprise license), reverts to non-expiring single-instance Personal License |
 | **[FlexRule](https://flexrule.com/)** | **~$15 Million Revenue** (Bootstrapped / Private) | End-to-end decision automation and business rules platform. Combines business rules, decision models, data pipelines, and workflow orchestration. | Commercial licensing starts at ~$500/month per server node | 30-day free trial available upon request / evaluation registration |
 | **[DecisionRules.io](https://decisionrules.io/)** | **~$5 Million ARR** (Series A / Cloud-Native Startup) | Modern cloud-native decision automation platform. Delivers API-first rule engines, decision tables, custom scripts, and low-latency rule execution. | Lite plan starts at €291/month (or €3,500/year) | Free Forever plan (1 user, 1 project, 10 rules/flows, 1,000 API calls/month) |
+| **[FeeGuard](https://feeguard.dev/)** | **Independent** | Read-only Stripe fee, payout, and billing anomaly detection audit for revenue operations and finance decision automation. | EUR 240 one-time audit | Free read-only pre-audit check |
 
 ---
 
